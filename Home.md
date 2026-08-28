@@ -1,6 +1,6 @@
 # Welcome to the Gallide wiki!
 
-be sure to read about how to read a file for [dparse](https://docs.rs/djal_parser/0.2.1/djal_parser/)
+be sure to read about how to write a configuration file for [dparse](https://docs.rs/djal_parser/0.2.1/djal_parser/)
 
 ## Main Box
 *this section is for every setting that touches the box where files and folders and located*
