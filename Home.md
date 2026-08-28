@@ -1,4 +1,4 @@
-Welcome to the Gallide wiki!
+# Welcome to the Gallide wiki!
 
 be sure to read about how to read a file for [dparse](https://docs.rs/djal_parser/0.2.1/djal_parser/)
 
@@ -67,8 +67,13 @@ be sure to read about how to read a file for [dparse](https://docs.rs/djal_parse
 | Name  | Description | Default |
 |-------|-----|------------|
 | display tooltips | if false tooltips won't be drawn to the terminal | yes |
+## Directory Line
+### Booleans
+| Name  | Description | Default |
+|-------|-----|------------|
+| display directory | if false the current directory won't be drawn to the terminal | yes |
 
-## Default Config
+# Default Config
 ```
 !! Main Box
   text color: white 
