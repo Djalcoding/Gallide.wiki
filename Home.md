@@ -34,7 +34,39 @@ be sure to read about how to read a file for [dparse](https://docs.rs/djal_parse
 |-------|-----|------------|
 | searchbar border color | color of searchbar border when unselected  | white |
 | searchbar border color | color of searchbar text | white |
+| insert searchbar color | color of searchbar border when selected  | red |
+| searchbar background color | background color of the searchbar  | black |
 
+### Text
+| Name  | Description | Default |
+|-------|-----|------------|
+| searchbar title | the title of the searchbar  | " Search " |
+
+### Booleans
+| Name  | Description | Default |
+|-------|-----|------------|
+| case sensitive | if false capitalization will not matter when searching the directory | no |
+| enable searchbar | if false the searchbar will not be used | yes |
+
+
+### Enums
+| Name  | Description | Possible Values | Default | 
+|-------|-----|------------|-------|
+| searchbar border type | the type of the box border | Plain, Thick, Double, Rounded, None | Plain |
+
+## Tooltips
+*this section is for every setting that touches tooltips*
+### Color
+| Name  | Description | Default |
+|-------|-----|------------|
+| tooltip text color | color of the highlighted descriptor | black |
+| tooltip highlight color | color of highlight for the descriptor  | white |
+| tooltip keybind color | color of the keybinds | white |
+
+### Booleans
+| Name  | Description | Default |
+|-------|-----|------------|
+| display tooltips | if false tooltips won't be drawn to the terminal | yes |
 
 ## Default Config
 ```
